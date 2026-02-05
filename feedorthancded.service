@@ -1,0 +1,10 @@
+[Unit]
+Description=Sube a Orthanc dedicado
+After=network.target
+[Service]
+User=administrador
+WorkingDirectory=/home/admincmr/feedorthanc
+ExecStart=/home/admincmr/feedorthancded/venv/bin/python /home/admincmr/feedorthancded/FeedOrthancDed.py
+Restart=always
+[Install]
+WantedBy=multi-user.target
